@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "SFSSZipArchivePlugin"
-  spec.version      = "1.0.1"
+  spec.version      = "1.0.2"
   spec.summary      = "SFSSZipArchivePlugin.思澈 zip 可选组件"
 
   # This description is used to generate tags and improve search results.
@@ -137,6 +137,6 @@ Pod::Spec.new do |spec|
    spec.requires_arc = true
 
    spec.xcconfig = { 'OTHER_LDFLAGS' => '-lObjC' } 
-   spec.dependency "SifliOCore", "~> 2.0.1"
+   spec.dependency "SifliOCore", "~> 2.0"
 
 end
