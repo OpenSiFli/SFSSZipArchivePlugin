@@ -1,13 +1,13 @@
 {
-  "originHash" : "0348bdbc5164d3449366035e7b493d51dd09c7856b8dd4cdfd98fa798e16b2e2",
+  "originHash" : "f02af0397082dcd09e605912d39e2d1b6ae87876388fc40a0361c18f735ab2c1",
   "pins" : [
     {
       "identity" : "sifliocore",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/OpenSiFli/SifliOCore.git",
       "state" : {
-        "revision" : "d2256ba527baa25f1926510e4417063e5289e63f",
-        "version" : "2.0.1"
+        "revision" : "d4848b15731cb5da211beb4a49f94693c7169774",
+        "version" : "2.2.7"
       }
     }
   ],

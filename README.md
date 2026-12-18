@@ -9,10 +9,9 @@ Swift Package
 ```
 https://github.com/OpenSiFli/SFSSZipArchivePlugin.git
 ``` 
-CocoaPod
-
+最新版本号
 ```
-pod 'SFSSZipArchivePlugin','1.0.1'
+1.0.3
 ```
 
 ## 使用实例
@@ -22,3 +21,6 @@ import SFSSZipArchivePlugin
 SFZipHelper.shared().zipDelegate = SFSSZipArchiver.shared()
 ```
 
+## update log
+- 1.0.2 初始版本
+- 1.0.3 最低iOS版本提高到15.0，1.0.3 日志输出从外部输入，需要配合SifliOCore 2.2.7以上版本

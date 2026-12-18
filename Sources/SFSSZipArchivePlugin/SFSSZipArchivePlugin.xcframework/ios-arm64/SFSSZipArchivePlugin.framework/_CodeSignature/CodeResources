@@ -10,11 +10,11 @@
 		</data>
 		<key>Headers/SFSSZipArchiver.h</key>
 		<data>
-		IdNenRC2D3DkiWOSTgCz6Q3yu1k=
+		eSUIslQVBprDaK10BNnJSU+CdnQ=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Tu9bDSMJA6+u6dlcHJ2hZMfK4Pg=
+		JHTbnK45UsJBSn62SAQ8qAd8PQQ=
 		</data>
 		<key>LICENSE</key>
 		<data>
@@ -29,10 +29,6 @@
 	<dict>
 		<key>Headers/SFSSZipArchivePlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			27qlWfcnhpmHGVQdUmaOgCIAHq8=
-			</data>
 			<key>hash2</key>
 			<data>
 			7vLZSrXmigo3miMkCbeERGjAOyPM7/DybvtUlDtX7pE=
@@ -40,21 +36,13 @@
 		</dict>
 		<key>Headers/SFSSZipArchiver.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			IdNenRC2D3DkiWOSTgCz6Q3yu1k=
-			</data>
 			<key>hash2</key>
 			<data>
-			8fwfY2dGkvGtj1o237Tc03cOaMBfkeKDhPxZJ4+am8w=
+			JlFV0ieR/bdDA5PMpjuGsj6sIVBTxqMKaoCLOOL9wQk=
 			</data>
 		</dict>
 		<key>LICENSE</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			F6LTl+RBugQ3i5tHJ0u0h632bEQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			Z1GBwD/BMCochVTAD3vpu0IMXbydzCATQzzsFEQT3gM=
@@ -62,10 +50,6 @@
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			i059DdwS9DLvNOO+c80toSjJ3Y4=
-			</data>
 			<key>hash2</key>
 			<data>
 			AZEfLiFqmXfYaG6CtcOGN6o9fppzmZQG2dTI6bQ66AE=
