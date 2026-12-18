@@ -7,7 +7,7 @@ import PackageDescription
 let package = Package(
     name: "SFSSZipArchivePlugin",
     platforms: [
-        .iOS(.v15),
+        .iOS(.v13),
         .macOS(.v10_15)
     ],
     products: [
@@ -17,7 +17,7 @@ let package = Package(
     ],
     dependencies: [
         // 添加对 Zip 库的依赖
-        .package(url: "https://github.com/OpenSiFli/SifliOCore.git", .upToNextMajor(from: "2.2.7"))
+        .package(url: "https://github.com/OpenSiFli/SifliOCore.git", .upToNextMajor(from: "2.2.8"))
         // 注意：这里使用了 from: "2.1.0" 而不是 .upToNextMinor(from: "2.1")，
         // 因为 .upToNextMinor 不是一个有效的 Swift Package Manager 语法。
         // 如果你确实想要自动更新到下一个次要版本，可以使用 from: 并省略具体的次版本号，

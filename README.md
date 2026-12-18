@@ -23,4 +23,4 @@ SFZipHelper.shared().zipDelegate = SFSSZipArchiver.shared()
 
 ## update log
 - 1.0.2 初始版本
-- 1.0.3 最低iOS版本提高到15.0，1.0.3 日志输出从外部输入，需要配合SifliOCore 2.2.7以上版本
+- 1.0.4 最低iOS版本提高到13.0，日志输出从外部输入，需要配合SifliOCore 2.2.8以上版本

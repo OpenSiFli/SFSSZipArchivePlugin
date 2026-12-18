@@ -10,7 +10,8 @@
 
 NS_ASSUME_NONNULL_BEGIN
 ///1.0.3 日志输出从外部输入
-static NSString * const kSFSSZipArchiverVersion = @"1.0.3";
+///1.0.4 最低支持iOS13.0
+static NSString * const kSFSSZipArchiverVersion = @"1.0.4";
 @interface SFSSZipArchiver: NSObject<SFZipHelperDelegate>
 + (SFSSZipArchiver *)shared;
 
